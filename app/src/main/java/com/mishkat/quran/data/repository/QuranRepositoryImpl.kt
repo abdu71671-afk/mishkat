@@ -242,7 +242,7 @@ class QuranRepositoryImpl(
     override suspend fun findMutashabihatOffline(referenceAyah: Ayah): List<AyahWithSurah> =
         withContext(Dispatchers.IO) {
             val words = referenceAyah.textImlaeiForSearch
-                .split(Regex("\s+"))
+                .split(Regex("\\s+"))
                 .filter { it.length >= 2 }
             if (words.size < 3) return@withContext emptyList()
 

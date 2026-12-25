@@ -200,7 +200,7 @@ fun HifzSessionScreen(
             items(ayahs, key = { it.id }) { ayah ->
                 val isRevealed = revealedAyahIds.contains(ayah.id)
                 val maskedText = remember(ayah.textUthmani, fullMaskMode) {
-                    val words = ayah.textUthmani.split(Regex("\s+"))
+                    val words = ayah.textUthmani.split(Regex("\\s+"))
                     if (fullMaskMode) "••• ••• •••"
                     else "${words.firstOrNull().orEmpty()} ••• •••"
                 }
