@@ -94,8 +94,7 @@ class MishkatDailyNotificationWorker(
                 val ayahs = db.ayahDao().getBySurah(targetSurahId)
                 val ayah = if (ayahs.isNotEmpty()) ayahs[daySeed % ayahs.size] else return Result.success()
                 val tafsir = db.tafsirDao().getByAyahId(ayah.id)?.textArabic?.take(110).orEmpty()
-                val body = if (tafsir.isNotBlank()) "${ayah.textUthmani}
-$tafsir" else ayah.textUthmani
+                val body = if (tafsir.isNotBlank()) "${ayah.textUthmani}\n$tafsir" else ayah.textUthmani
                 MishkatNotificationChannels.showNotification(
                     context = applicationContext,
                     notifId = 2001,
