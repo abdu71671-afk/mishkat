@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mishkat_emerald">#FF0F4C3A</color>
+    <color name="mishkat_gold">#FFC59B43</color>
+    <color name="mishkat_parchment">#FFFAF6EE</color>
+    <color name="mishkat_parchment_card">#FFF2EBDD</color>
+    <color name="mishkat_pure_light">#FFFDFDFC</color>
+    <color name="mishkat_deep_slate">#FF0E1412</color>
+    <color name="mishkat_amoled">#FF000000</color>
+    <color name="mishkat_amoled_surface">#FF132A22</color>
+    <color name="mishkat_night_text">#FFEDE8DC</color>
+</resources>
