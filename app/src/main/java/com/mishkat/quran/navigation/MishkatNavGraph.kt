@@ -349,7 +349,6 @@ private fun MainAdaptiveShell(
                                 tabNavController.navigate(MishkatDestination.TajweedGuide.route) { launchSingleTop = true }
                             },
                             onChangeQiyamSpeed = onChangeQiyamSpeed,
-                onToggleTajweed = onToggleTajweed,
                             onPersistLastRead = onUpdateLastRead,
                             activeAudioSurahId = if (audioState.hasActiveSession) audioState.currentSurahId else null,
                             activeAudioAyahNumber = if (audioState.hasActiveSession) audioState.currentAyahNumber else null,
