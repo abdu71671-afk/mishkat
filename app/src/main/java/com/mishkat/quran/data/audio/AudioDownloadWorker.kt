@@ -46,7 +46,7 @@ class AudioDownloadWorker(
             val surahDir = File(baseDir, surahId.toString().padStart(3, '0')).apply { mkdirs() }
             val outFile = File(surahDir, "${ayahNum.toString().padStart(3, '0')}.mp3")
             if (!outFile.exists() || outFile.length() == 0L) {
-                val urlStr = EveryAyahUrlBuilder.buildAyahUrl(reciter.everyAyahFolder, surahId, ayahNum)
+                val urlStr = EveryAyahUrlBuilder.buildAyahUrl(reciter, surahId, ayahNum)
                 runCatching {
                     val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
                         connectTimeout = 12000
