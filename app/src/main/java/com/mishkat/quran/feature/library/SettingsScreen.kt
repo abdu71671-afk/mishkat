@@ -50,6 +50,7 @@ import com.mishkat.quran.core.components.MishkatPrimaryButton
 import com.mishkat.quran.core.components.MishkatSecondaryButton
 import com.mishkat.quran.core.integrity.QuranIntegrityValidator
 import com.mishkat.quran.core.theme.MishkatThemeTokens
+import com.mishkat.quran.data.reminder.MishkatDailyNotificationWorker
 import com.mishkat.quran.domain.model.MishkatThemeMode
 import com.mishkat.quran.domain.model.ReadingMode
 import com.mishkat.quran.domain.model.UserPreferences
@@ -67,6 +68,8 @@ fun SettingsScreen(
     onToggleCircadian: (Boolean) -> Unit,
     onChangeFontSize: (Float) -> Unit,
     onChangeReadingMode: (ReadingMode) -> Unit,
+    onToggleTajweed: (Boolean) -> Unit,
+    onOpenTajweedGuide: () -> Unit,
     onSelectDefaultReciter: (String) -> Unit,
     onOpenDownloads: () -> Unit,
     onUpdateReminder: (Boolean, Int, Int) -> Unit,
@@ -340,6 +343,19 @@ fun SettingsScreen(
                 modifier = Modifier.fillMaxWidth()
             )
         }
+
+
+        MishkatSecondaryButton(
+            text = stringResource(R.string.notif_test_button),
+            onClick = {
+                MishkatDailyNotificationWorker.scheduleAll(context, MishkatDailyNotificationWorker.KIND_DAILY_AYAH, true, 24L)
+                MishkatDailyNotificationWorker.scheduleAll(context, MishkatDailyNotificationWorker.KIND_DAILY_HADITH, true, 24L)
+                MishkatDailyNotificationWorker.scheduleAll(context, MishkatDailyNotificationWorker.KIND_ADHKAR, true, 12L)
+                MishkatDailyNotificationWorker.scheduleAll(context, MishkatDailyNotificationWorker.KIND_FRIDAY_KAHF, true, 24L)
+                MishkatDailyNotificationWorker.sendTestNotificationNow(context)
+            },
+            modifier = Modifier.fillMaxWidth()
+        )
 
         // 5. النسخ الاحتياطي والاستعادة المحلية (SAF JSON)
         Text(text = stringResource(R.string.settings_section_backup), style = MaterialTheme.typography.titleMedium)

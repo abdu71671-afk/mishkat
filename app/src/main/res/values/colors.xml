@@ -9,4 +9,5 @@
     <color name="mishkat_amoled">#FF000000</color>
     <color name="mishkat_amoled_surface">#FF132A22</color>
     <color name="mishkat_night_text">#FFEDE8DC</color>
+    <color name="ic_launcher_background">#FFFAF6EE</color>
 </resources>

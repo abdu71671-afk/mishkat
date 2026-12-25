@@ -1,37 +1,26 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    
     <string name="app_name">مِشْكاة</string>
     <string name="app_tagline">مصحفك الهادئ بدون إعلانات أو تتبع</string>
-
-    
     <string name="tab_home">الرئيسية</string>
     <string name="tab_mushaf">المصحف</string>
     <string name="tab_audio">الاستماع</string>
     <string name="tab_library">المكتبة</string>
-
-    
     <string name="offline_shield_label">يعمل دون إنترنت</string>
     <string name="offline_shield_title">ميثاق العمل دون اتصال والنزاهة الدينية</string>
     <string name="offline_shield_body">صُمم تطبيق مِشْكاة ليعمل دون إنترنت ودون أي إعلانات أو أدوات تتبع. تُستمد جميع النصوص القرآنية والتفاسير حصريًا من المصادر الرسمية المدققة: مجمع الملك فهد لطباعة المصحف الشريف، ومنصة القرآن المعتمدة، والتفسير الميسر، مع فحص نزاهة تلقائي لعدد السور والآيات وبصمة قاعدة البيانات.</string>
     <string name="offline_shield_confirm">فهمت</string>
-
-    
     <string name="splash_subtitle">القراءة الهادئة لكتاب الله</string>
-
-    
     <string name="onboarding_skip">تخطي</string>
     <string name="onboarding_next">التالي</string>
     <string name="onboarding_previous">السابق</string>
     <string name="onboarding_start">ابدأ القراءة الآن</string>
     <string name="onboarding_step_indicator">الخطوة %1$d من %2$d</string>
-
     <string name="onboarding_step1_title">مصحف نقي بلا إعلانات ولا تتبع</string>
     <string name="onboarding_step1_desc">مساحة هادئة للقرآن الكريم فقط، خالية تمامًا من الإعلانات وأدوات التتبع والحسابات الإلزامية، وتُحفظ تفضيلاتك محليًا على جهازك.</string>
     <string name="onboarding_step1_badge_1">صفر إعلانات</string>
     <string name="onboarding_step1_badge_2">صفر تتبع</string>
     <string name="onboarding_step1_badge_3">مصادر موثقة فقط</string>
-
     <string name="onboarding_step2_title">اختر مظهر القراءة والورد اليومي</string>
     <string name="onboarding_step2_desc">يمكنك تغيير المظهر وهدف الورد اليومي في أي وقت من صفحة المكتبة.</string>
     <string name="onboarding_wird_title">هدف الورد اليومي (عدد الصفحات)</string>
@@ -39,15 +28,12 @@
     <string name="onboarding_wird_page_single">صفحة واحدة يوميًا</string>
     <string name="onboarding_wird_pages_dual">صفحتان يوميًا</string>
     <string name="onboarding_wird_pages_many">%1$d صفحة يوميًا</string>
-
     <string name="onboarding_step3_title">تذكير يومي هادئ (اختياري)</string>
     <string name="onboarding_step3_desc">اختر تفعيل تذكير لطيف للورد اليومي دون إزعاج أو رسائل لوم، مع حفظ اختيارك محليًا على جهازك.</string>
     <string name="onboarding_reminder_toggle_title">تفعيل التذكير الهادئ</string>
     <string name="onboarding_reminder_toggle_on">مُفعّل — سيُحفظ موعدك الهادئ</string>
     <string name="onboarding_reminder_toggle_off">غير مُفعّل — القراءة بحرية تامة</string>
     <string name="onboarding_reminder_time_label">الوقت المفضل للتذكير</string>
-
-    
     <string name="theme_warm_parchment">الورق الدافئ</string>
     <string name="theme_warm_parchment_desc">خلفية ورقية هادئة مريحة للعين نهارًا</string>
     <string name="theme_pure_light">النور الصافي</string>
@@ -56,8 +42,6 @@
     <string name="theme_deep_slate_dark_desc">داكن متوازن لقراءة مريحة مساءً</string>
     <string name="theme_amoled_qiyam">قيام الليل</string>
     <string name="theme_amoled_qiyam_desc">أسود نقي لشاشات العرض السوداء وتهجد خاشع</string>
-
-    
     <string name="home_greeting">السلام عليكم ورحمة الله</string>
     <string name="home_subtitle">أهلًا بك في مِشْكاة</string>
     <string name="home_search_cd">البحث في القرآن الكريم</string>
@@ -66,20 +50,17 @@
     <string name="home_resume_details_format">الآية %1$d • الصفحة %2$d من 604</string>
     <string name="home_resume_cta">متابعة القراءة</string>
     <string name="home_progress_percent_format">%1$d٪</string>
-
     <string name="home_khatmah_title">الختمة اليومية</string>
     <string name="home_khatmah_remaining_format">المتبقي اليوم: %1$d صفحة</string>
     <string name="home_khatmah_done_today">أتممت ورد اليوم، تقبّل الله</string>
     <string name="home_hifz_title">مراجعة الحفظ</string>
     <string name="home_hifz_due_format">%1$d مواضع مستحقة</string>
     <string name="home_hifz_zero_due">لا توجد مراجعات مستحقة اليوم</string>
-
     <string name="home_favorites_title">السور المفضلة</string>
     <string name="home_favorites_subtitle">وصول سريع للقراءة أو الاستماع</string>
     <string name="home_surah_meta_format">%1$s • %2$d آية • ص %3$d</string>
     <string name="home_play_surah_cd">استماع إلى سورة %1$s</string>
     <string name="home_open_surah_cd">فتح سورة %1$s في المصحف</string>
-
     <string name="home_current_wird_label">هدف الورد اليومي</string>
     <string name="home_current_theme_label">المظهر النشط</string>
     <string name="home_reminder_status_label">التذكير الهادئ</string>
@@ -89,8 +70,6 @@
     <string name="home_open_library">تعديل التفضيلات والمظهر</string>
     <string name="home_quick_theme_switch">تبديل المظهر</string>
     <string name="home_verify_integrity">فحص نزاهة المصحف</string>
-
-    
     <string name="search_title">البحث في القرآن الكريم</string>
     <string name="search_placeholder">ابحث بكلمة أو اسم سورة أو رقم صفحة...</string>
     <string name="search_clear_cd">مسح البحث</string>
@@ -111,8 +90,6 @@
     <string name="search_action_reset">مسح عبارة البحث</string>
     <string name="search_db_missing_title">قاعدة بيانات المصحف غير متوفرة</string>
     <string name="search_db_missing_desc">تأكد من وجود ملف قاعدة البيانات المعتمد ثم أعد فحص النزاهة.</string>
-
-    
     <string name="mushaf_title">المصحف الشريف</string>
     <string name="mushaf_page_header_format">ص %1$d • جزء %2$d</string>
     <string name="mushaf_index_cd">فهرس السور والأجزاء والصفحات</string>
@@ -132,8 +109,6 @@
     <string name="mushaf_empty_desc">تُربط هنا قاعدة البيانات المعتمدة من مجمع الملك فهد لطباعة المصحف الشريف بعد فحص عدد السور (١١٤) والآيات (٦٢٣٦) وبصمة السلامة الرقمية.</string>
     <string name="mushaf_action_verify">تشغيل فحص النزاهة</string>
     <string name="mushaf_action_back_home">العودة إلى الرئيسية</string>
-
-    
     <string name="ayah_sheet_title_format">سورة %1$s • الآية %2$d</string>
     <string name="ayah_sheet_meta_format">الصفحة %1$d • الجزء %2$d</string>
     <string name="ayah_action_listen">استماع</string>
@@ -165,8 +140,6 @@
     <string name="tadabbur_saved_notice">تم حفظ خاطرة التدبر محليًا</string>
     <string name="share_card_chooser_title">مشاركة بطاقة الآية</string>
     <string name="share_card_error">تعذر تجهيز صورة البطاقة للمشاركة</string>
-
-    
     <string name="word_inspector_title">مفتش الكلمة</string>
     <string name="word_inspector_select_hint">اختر كلمة من الآية لاستعراضها:</string>
     <string name="word_inspector_status_title">حالة المعجم الموثق</string>
@@ -175,8 +148,6 @@
     <string name="word_inspector_tts_ready">جارٍ نطق الكلمة عبر الصوت المحلي للجهاز.</string>
     <string name="word_inspector_tts_unavailable">النطق الصوتي العربي غير متاح على هذا الجهاز حاليًا.</string>
     <string name="word_inspector_close">إغلاق</string>
-
-    
     <string name="index_sheet_title">فهرس المصحف</string>
     <string name="index_tab_surahs">السور</string>
     <string name="index_tab_juz">الأجزاء</string>
@@ -185,8 +156,6 @@
     <string name="index_page_jump_label">انتقل إلى رقم صفحة (1 إلى 604)</string>
     <string name="index_page_jump_button">انتقال</string>
     <string name="index_page_jump_error">أدخل رقمًا صحيحًا بين 1 و604</string>
-
-    
     <string name="display_sheet_title">المظهر وإعدادات القراءة</string>
     <string name="display_reading_mode_title">وضع القراءة</string>
     <string name="display_mode_pages">وضع الصفحات</string>
@@ -196,16 +165,12 @@
     <string name="display_circadian_desc">تدفئة لطيفة للورق تلقائيًا حسب وقت اليوم</string>
     <string name="display_qiyam_toggle_title">تفعيل وضع القيام الليلي</string>
     <string name="display_qiyam_toggle_desc">أسود نقي مع بقاء الشاشة مضاءة وتمرير هادئ</string>
-
-    
     <string name="audio_title">الاستماع</string>
     <string name="audio_selected_surah_format">السورة المختارة: سورة %1$s</string>
     <string name="audio_empty_title">محرك التلاوات الصوتية في المرحلة الرابعة</string>
     <string name="audio_empty_desc">سيضم هذا القسم التلاوات المعتمدة برواية حفص عن عاصم مع التشغيل في الخلفية والتكرار للحفظ والتحميل للعمل دون إنترنت.</string>
     <string name="audio_action_open_mushaf">استعراض المصحف</string>
     <string name="audio_action_open_library">إدارة التفضيلات</string>
-
-    
     <string name="library_title">المكتبة والتفضيلات</string>
     <string name="library_theme_section">مظهر القراءة</string>
     <string name="library_wird_section">هدف الورد اليومي</string>
@@ -215,8 +180,6 @@
     <string name="library_decrease_wird">إنقاص صفحة</string>
     <string name="library_increase_wird">زيادة صفحة</string>
     <string name="library_privacy_note">لا توجد إعلانات أو أدوات تتبع في مِشْكاة، وجميع إعداداتك محفوظة محليًا على جهازك فقط.</string>
-
-    
     <string name="integrity_dialog_title">تقرير نزاهة قاعدة البيانات</string>
     <string name="integrity_status_pending">قاعدة البيانات غير متوفرة أو لم تُنسخ بعد</string>
     <string name="integrity_status_valid">تم التحقق بنجاح — 114 سورة و6236 آية مطابقة تمامًا</string>
@@ -227,19 +190,13 @@
     <string name="integrity_expected_checksum">فحص البصمة الرقمية: مفعّل وجاهز</string>
     <string name="integrity_checksum_short_format">بصمة الملف: %1$s</string>
     <string name="integrity_close">إغلاق</string>
-
-    
     <string name="time_fajr">بعد الفجر</string>
     <string name="time_morning">الصباح</string>
     <string name="time_afternoon">العصر</string>
     <string name="time_evening">المساء</string>
     <string name="time_qiyam">قبل النوم</string>
-
-    
     <string name="cd_mishkat_logo">شعار تطبيق مِشْكاة</string>
     <string name="cd_offline_shield">درع العمل دون اتصال والمصادر المعتمدة</string>
-
-    
     <string name="audio_reciters_title">اختر القارئ المعتمد</string>
     <string name="audio_quick_surahs_title">تشغيل سريع للسور</string>
     <string name="audio_repeat_title">تكرار الآية للحفظ</string>
@@ -267,14 +224,10 @@
     <string name="audio_next_cd">الآية التالية</string>
     <string name="audio_prev_cd">الآية السابقة</string>
     <string name="audio_close_cd">إغلاق المشغل</string>
-
-    
     <string name="commute_title">وضع التنقل الآمن</string>
     <string name="commute_swipe_hint">اسحب يمينًا أو يسارًا للتنقل بين الآيات دون تشتيت</string>
     <string name="commute_prev_surah">السورة السابقة</string>
     <string name="commute_next_surah">السورة التالية</string>
-
-    
     <string name="download_title">مدير التحميلات دون إنترنت</string>
     <string name="download_storage_label">المساحة المستخدمة حاليًا</string>
     <string name="download_clear_all">حذف جميع التحميلات</string>
@@ -288,15 +241,12 @@
     <string name="download_partial_error">تعذّر تحميل بعض الآيات، حاول مجددًا عند تحسن الاتصال</string>
     <string name="download_deleted_notice">تم حذف ملفات السورة المحلية</string>
     <string name="download_cache_cleared">تم تنظيف جميع الملفات الصوتية المحلية</string>
-
-    
     <string name="settings_section_display">1. المظهر والقراءة</string>
     <string name="settings_section_audio">2. الصوتيات والتحميل بدون إنترنت</string>
     <string name="settings_section_khatmah">3. الختمة والتذكيرات الهادئة</string>
     <string name="settings_section_hifz">4. الحفظ والمراجعة</string>
     <string name="settings_section_backup">5. النسخ الاحتياطي والاستعادة المحلية</string>
     <string name="settings_section_about">6. عن مِشْكاة والمصادر المعتمدة</string>
-
     <string name="settings_default_reciter_title">القارئ الافتراضي</string>
     <string name="settings_hifz_mask_title">وضع الإخفاء الافتراضي للتسميع</string>
     <string name="settings_hifz_reminders_title">تذكير مراجعات الحفظ المستحقة</string>
@@ -314,4 +264,208 @@
 • مشروع تنزيل للنص القرآني المدقق
 • منصة التلاوات القرآنية المجازة برواية حفص عن عاصم</string>
     <string name="settings_about_pledge">ميثاق الخصوصية: صفر إعلانات، صفر تتبع، صفر حسابات إلزامية، ولا يُولّد أي نص قرآني أو تفسيري بالذكاء الاصطناعي.</string>
-<string name="hifz_due_section_title">مِشْكاة</string><string name="hifz_hide_all">مِشْكاة</string><string name="hifz_mask_first_word">إظهار أول كلمة فقط</string><string name="hifz_mask_full">إخفاء كلي للآيات</string><string name="hifz_mastered_action">مِشْكاة</string><string name="hifz_missed_action">مِشْكاة</string><string name="hifz_mutashabihat_action">مِشْكاة</string><string name="hifz_no_due">مِشْكاة</string><string name="hifz_reveal_all">مِشْكاة</string><string name="hifz_stage_format">مِشْكاة</string><string name="hifz_tap_to_reveal">مِشْكاة</string><string name="hifz_title">مِشْكاة</string><string name="khatmah_daily_range_format">مِشْكاة</string><string name="khatmah_daily_range_title">مِشْكاة</string><string name="khatmah_days_15">مِشْكاة</string><string name="khatmah_days_30">مِشْكاة</string><string name="khatmah_days_60">مِشْكاة</string><string name="khatmah_done_notice">مِشْكاة</string><string name="khatmah_duration_title">مِشْكاة</string><string name="khatmah_excused_today_desc">مِشْكاة</string><string name="khatmah_excused_today_title">تفعيل يوم عذر اليوم</string><string name="khatmah_mark_done">مِشْكاة</string><string name="khatmah_mercy_desc">مِشْكاة</string><string name="khatmah_mercy_title">نظام الاستمرارية الرحيم</string><string name="khatmah_notif_body">مِشْكاة</string><string name="khatmah_notif_channel_desc">مِشْكاة</string><string name="khatmah_notif_channel_name">مِشْكاة</string><string name="khatmah_notif_title">مِشْكاة</string><string name="khatmah_progress_format">مِشْكاة</string><string name="khatmah_reminder_title">تذكير الختمة اليومي</string><string name="khatmah_streak_format">مِشْكاة</string><string name="khatmah_title">مِشْكاة</string><string name="library_bookmark_filter_all">الكل</string><string name="library_bookmarks_empty">لا توجد علامات محفوظة بعد</string><string name="library_bookmarks_section">العلامات المصنفة</string><string name="library_delete_note">حذف الملاحظة</string><string name="library_edit_note">تعديل الملاحظة</string><string name="library_highlight_title">آية أثرت فيك سابقًا</string><string name="library_open_hifz">فتح استوديو الحفظ</string><string name="library_open_khatmah">فتح مخطط الختمة</string><string name="library_settings_button">مِشْكاة</string><string name="library_tadabbur_empty">لا توجد ملاحظات تدبر بعد</string><string name="library_tadabbur_section">دفتر التدبر والملاحظات</string><string name="mutashabihat_empty">مِشْكاة</string><string name="mutashabihat_matches_label">مِشْكاة</string><string name="mutashabihat_reference_label">مِشْكاة</string><string name="mutashabihat_title">مِشْكاة</string><string name="settings_title">الإعدادات</string></resources>
+    <string name="mushaf_printed_surah_label">سورة %1$s</string>
+    <string name="mushaf_printed_juz_label">الجزء %1$s</string>
+    <string name="share_card_templates_title">اختر قالب البطاقة</string>
+    <string name="share_template_warm">ورقي دافئ</string>
+    <string name="share_template_emerald">زمردي ملكي</string>
+    <string name="share_template_night">أسود ليلي</string>
+    <string name="home_quick_tools_title">أدوات مشكاة</string>
+    <string name="tool_khatmah">مخطط الختمة</string>
+    <string name="tool_hifz_studio">استوديو الحفظ</string>
+    <string name="tool_mutashabihat_quiz">اختبارات المتشابهات</string>
+    <string name="tool_tajweed_guide">دليل أحكام التجويد</string>
+    <string name="tool_adhkar_tasbih">الأذكار والمسبحة</string>
+    <string name="tool_prayer_qibla">مواقيت الصلاة والقبلة</string>
+    <string name="tool_tadabbur_journal">دفتر التدبر</string>
+    <string name="tool_reading_stats">إحصائيات القراءة</string>
+    <string name="display_tajweed_title">تلوين أحكام التجويد</string>
+    <string name="display_tajweed_desc">تلوين هادئ للقواعد دون تغيير النص العثماني</string>
+    <string name="tajweed_open_guide_button">فتح دليل أحكام التجويد</string>
+    <string name="tajweed_guide_short_btn">الشرح</string>
+    <string name="tajweed_guide_title">دليل وشرح أحكام التجويد</string>
+    <string name="tajweed_guide_subtitle">مرجع مبسط لأحكام التجويد الأساسية مع أمثلة مباشرة من المصحف.</string>
+    <string name="tajweed_example_ref_format">سورة %1$s — الآية %2$s</string>
+    <string name="tajweed_rule_izhar">الإظهار</string>
+    <string name="tajweed_izhar_def">إخراج النون الساكنة أو التنوين من مخرجهما بوضوح دون غنة زائدة عند ملاقاة حروف الحلق.</string>
+    <string name="tajweed_izhar_letters">الحروف: ء هـ ع ح غ خ</string>
+    <string name="tajweed_izhar_tip">انطق النون واضحة تمامًا قبل حرف الحلق دون سكت.</string>
+    <string name="tajweed_rule_idgham_ghunnah">الإدغام بغنة</string>
+    <string name="tajweed_idgham_g_def">إدخال النون الساكنة أو التنوين في أحد حروف ينمو مع غنة ظاهرة بمقدار حركتين.</string>
+    <string name="tajweed_idgham_g_letters">الحروف: ي ن م و</string>
+    <string name="tajweed_idgham_g_tip">ادمج الصوت مع خروج غنة ناعمة من الخيشوم بمقدار حركتين.</string>
+    <string name="tajweed_rule_idgham_no_ghunnah">الإدغام بغير غنة</string>
+    <string name="tajweed_idgham_ng_def">إدخال النون الساكنة أو التنوين في اللام أو الراء إدغامًا كاملًا بلا غنة.</string>
+    <string name="tajweed_idgham_ng_letters">الحروف: ل ر</string>
+    <string name="tajweed_idgham_ng_tip">تشديد الحرف التالي مباشرة مع إخفاء صوت النون تمامًا.</string>
+    <string name="tajweed_rule_iqlab">الإقلاب</string>
+    <string name="tajweed_iqlab_def">قلب النون الساكنة أو التنوين ميمًا مخفاة مع الغنة عند مجيء حرف الباء.</string>
+    <string name="tajweed_iqlab_letters">الحرف: ب</string>
+    <string name="tajweed_iqlab_tip">أطبق الشفتين برفق دون شد عند نطق الميم المخفاة بغنة.</string>
+    <string name="tajweed_rule_ikhfa">الإخفاء</string>
+    <string name="tajweed_ikhfa_def">النطق بالنون الساكنة أو التنوين بصفة بين الإظهار والإدغام مع بقاء الغنة بمقدار حركتين.</string>
+    <string name="tajweed_ikhfa_letters">باقي الحروف الهجائية (١٥ حرفًا)</string>
+    <string name="tajweed_ikhfa_tip">هيّئ الفم لمخرج الحرف التالي أثناء إصدار الغنة من الخيشوم.</string>
+    <string name="tajweed_rule_ghunnah">الغنة</string>
+    <string name="tajweed_ghunnah_def">صوت رخيم يخرج من الخيشوم ويظهر جليًا في النون والميم المشددتين.</string>
+    <string name="tajweed_ghunnah_letters">المواضع: نّ مّ</string>
+    <string name="tajweed_ghunnah_tip">اثبت على الصوت بمقدار حركتين بسلاسة وهدوء.</string>
+    <string name="tajweed_rule_qalqalah">القلقلة</string>
+    <string name="tajweed_qalqalah_def">اضطراب خفيف في المخرج عند النطق بأحد حروف قطب جد ساكنًا.</string>
+    <string name="tajweed_qalqalah_letters">الحروف: ق ط ب ج د</string>
+    <string name="tajweed_qalqalah_tip">أصدر نبرة مرتدة خفيفة دون إمالة الحرف إلى فتحة أو كسرة.</string>
+    <string name="tajweed_rule_madd">المدود</string>
+    <string name="tajweed_madd_def">إطالة الصوت بحرف المد عند وجود علامة المد أو سببه من همز أو سكون.</string>
+    <string name="tajweed_madd_letters">الحروف: ا و ي</string>
+    <string name="tajweed_madd_tip">التزم بمقدار المد المتصل أو المنفصل أو اللازم بسلاسة متزنة.</string>
+    <string name="hifz_plan_title">خطة الحفظ المنهجية</string>
+    <string name="hifz_plan_new_label">جديد</string>
+    <string name="hifz_plan_near_label">قريب</string>
+    <string name="hifz_plan_far_label">بعيد</string>
+    <string name="hifz_plan_save">حفظ الخطة</string>
+    <string name="hifz_open_quiz">اختبر حفظك</string>
+    <string name="quiz_title">اختبارات الحفظ والمتشابهات</string>
+    <string name="quiz_score_format">النتيجة: %1$s / %2$s</string>
+    <string name="quiz_mode_complete">أكمل الآية</string>
+    <string name="quiz_mode_surah">حدّد السورة</string>
+    <string name="quiz_mode_mutashabihat">مقارنة المتشابهات</string>
+    <string name="quiz_juz_chip_format">جزء %1$s</string>
+    <string name="quiz_prompt_complete">اختر الآية التالية الصحيحة:</string>
+    <string name="quiz_prompt_surah">إلى أي سورة تنتمي هذه الآية؟</string>
+    <string name="quiz_prompt_mutashabihat">اختر ختام الآية الصحيح:</string>
+    <string name="quiz_feedback_correct">إجابة صحيحة، أحسنت.</string>
+    <string name="quiz_feedback_wrong">إجابة غير صحيحة، راجع الآية.</string>
+    <string name="quiz_log_missed_action">إضافة إلى مراجعة الحفظ</string>
+    <string name="quiz_next_question">السؤال التالي</string>
+    <string name="adhkar_title">الأذكار والمسبحة</string>
+    <string name="adhkar_tab_tasbih">المسبحة</string>
+    <string name="adhkar_tab_morning">أذكار الصباح</string>
+    <string name="adhkar_tab_evening">أذكار المساء</string>
+    <string name="adhkar_next_phrase">تبديل الذكر</string>
+    <string name="adhkar_target_format">الهدف: %1$s</string>
+    <string name="adhkar_reset">إعادة التصفير</string>
+    <string name="dhikr_subhanallah">سُبْحَانَ اللَّهِ</string>
+    <string name="dhikr_alhamdulillah">الْحَمْدُ لِلَّهِ</string>
+    <string name="dhikr_allahuakbar">اللَّهُ أَكْبَرُ</string>
+    <string name="dhikr_astaghfirullah">أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ</string>
+    <string name="dhikr_la_ilaha_illallah">لَا إِلَٰهَ إِلَّا اللَّهُ</string>
+    <string name="adhkar_morning_1">أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ.</string>
+    <string name="adhkar_morning_2">اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ.</string>
+    <string name="adhkar_morning_3">رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا.</string>
+    <string name="adhkar_evening_1">أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ.</string>
+    <string name="adhkar_evening_2">اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ.</string>
+    <string name="adhkar_evening_3">بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.</string>
+    <string name="adhkar_repeat_3">ثلاث مرات</string>
+    <string name="adhkar_repeat_1">مرة واحدة</string>
+    <string name="prayer_title">مواقيت الصلاة والقبلة</string>
+    <string name="prayer_qibla_label">اتجاه القبلة التقريبي من الشمال</string>
+    <string name="prayer_qibla_degree_format">%1$s درجة</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_approx_note">مواقيت واتجاه قبلة تقريبية محسوبة فلكيًا دون إنترنت أو إذن موقع، يُنصح بمطابقتها مع التقويم المحلي.</string>
+    <string name="city_makkah">مكة المكرمة</string>
+    <string name="city_cairo">القاهرة</string>
+    <string name="city_riyadh">الرياض</string>
+    <string name="city_dubai">دبي</string>
+    <string name="city_amman">عمّان</string>
+    <string name="city_casablanca">الدار البيضاء</string>
+    <string name="city_istanbul">إسطنبول</string>
+    <string name="city_london">لندن</string>
+    <string name="stats_title">إحصائيات القراءة</string>
+    <string name="stats_progress_title">تقدم الختمة الحالية</string>
+    <string name="stats_page_juz_format">الصفحة %1$s — الجزء %2$s</string>
+    <string name="stats_streak_label">أيام الاستمرارية</string>
+    <string name="stats_bookmarks_label">العلامات المرجعية</string>
+    <string name="stats_tadabbur_label">ملاحظات التدبر</string>
+    <string name="stats_hifz_due_label">مراجعات الحفظ المستحقة</string>
+    <string name="khatmah_notif_title">تذكير الورد اليومي</string>
+    <string name="khatmah_notif_body">حان وقت وردك اليومي الهادئ من كتاب الله في مشكاة.</string>
+    <string name="khatmah_notif_channel_name">تذكيرات الختمة اليومية</string>
+    <string name="khatmah_notif_channel_desc">إشعار يومي هادئ لتذكيرك بقراءة وردك القرآني.</string>
+    <string name="library_settings_button">الإعدادات</string>
+    <string name="library_open_khatmah">مخطط الختمة</string>
+    <string name="library_open_hifz">استوديو الحفظ</string>
+    <string name="library_highlight_title">آية من دفتر التدبر</string>
+    <string name="library_bookmarks_section">العلامات المرجعية</string>
+    <string name="library_bookmark_filter_all">الكل</string>
+    <string name="library_bookmarks_empty">لا توجد علامات مرجعية محفوظة بعد.</string>
+    <string name="library_delete_note">حذف</string>
+    <string name="library_tadabbur_section">دفتر التدبر</string>
+    <string name="library_tadabbur_empty">لم تضف أي ملاحظات تدبرية بعد.</string>
+    <string name="library_edit_note">تعديل</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="khatmah_reminder_title">التذكير اليومي بالورد</string>
+    <string name="khatmah_mercy_title">وضع الأعذار (الاستمرارية الرحيمة)</string>
+    <string name="khatmah_mercy_desc">يحافظ على سلسلة استمراريتك في أيام العذر دون تصفير.</string>
+    <string name="khatmah_excused_today_title">تسجيل اليوم كعذر</string>
+    <string name="khatmah_excused_today_desc">يحفظ تقدمك اليوم دون انقطاع سلسلة الأيام.</string>
+    <string name="hifz_mask_full">إخفاء كلي</string>
+    <string name="hifz_mask_first_word">أول كلمة فقط</string>
+    <string name="khatmah_title">مخطط الختمة</string>
+    <string name="khatmah_daily_range_title">نطاق الورد اليومي</string>
+    <string name="khatmah_daily_range_format">من صفحة %1$d إلى صفحة %2$d (%3$d صفحات)</string>
+    <string name="khatmah_progress_format">التقدم: %1$d%%</string>
+    <string name="khatmah_streak_format">الاستمرارية: %1$d يوم</string>
+    <string name="khatmah_mark_done">أتممت ورد اليوم</string>
+    <string name="khatmah_done_notice">تقبل الله طاعتك، حُفظ تقدم ورد اليوم.</string>
+    <string name="khatmah_duration_title">مدة الختمة المستهدفة</string>
+    <string name="khatmah_days_15">١٥ يومًا</string>
+    <string name="khatmah_days_30">٣٠ يومًا</string>
+    <string name="khatmah_days_60">٦٠ يومًا</string>
+    <string name="hifz_title">استوديو الحفظ</string>
+    <string name="hifz_due_section_title">المراجعات المستحقة اليوم (%1$d)</string>
+    <string name="hifz_no_due">لا توجد مراجعات مستحقة الآن.</string>
+    <string name="hifz_stage_format">الفاصل: %1$d أيام</string>
+    <string name="hifz_hide_all">إخفاء الكل</string>
+    <string name="hifz_reveal_all">إظهار الكل</string>
+    <string name="hifz_tap_to_reveal">اضغط لإظهار الآية</string>
+    <string name="hifz_missed_action">أخطأت هنا</string>
+    <string name="hifz_mastered_action">أتقنتها</string>
+    <string name="hifz_mutashabihat_action">المتشابهات</string>
+    <string name="mutashabihat_title">مقارنة المتشابهات</string>
+    <string name="mutashabihat_reference_label">الآية المرجعية</string>
+    <string name="mutashabihat_matches_label">الآيات المتشابهة في المصحف</string>
+    <string name="mutashabihat_empty">لم يُعثر على متشابهات قريبة لهذه الآية.</string>
+    <string name="hadith_title">الأحاديث النبوية</string>
+    <string name="hadith_search_hint">ابحث في الأحاديث الموثقة</string>
+    <string name="hadith_filter_all">الكل</string>
+    <string name="hadith_filter_nawawi">الأربعون النووية</string>
+    <string name="hadith_filter_qudsi">أحاديث قدسية</string>
+    <string name="hadith_filter_saved">المحفوظات</string>
+    <string name="adhkar_tab_after_prayer">بعد الصلاة</string>
+    <string name="adhkar_tab_sleep">أذكار النوم</string>
+    <string name="adhkar_tab_quran_dua">أدعية قرآنية</string>
+    <string name="tasbih_target_open">مفتوح</string>
+    <string name="tasbih_custom_hint">ذكر مخصص (اختياري)</string>
+    <string name="tasbih_lifetime_format">الإجمالي المحفوظ: %1$s</string>
+    <string name="prayer_use_gps">تحديد الموقع تلقائيًا</string>
+    <string name="method_egypt">المصرية للمساحة</string>
+    <string name="method_ummalqura">أم القرى</string>
+    <string name="method_mwl">رابطة العالم الإسلامي</string>
+    <string name="method_isna">أمريكا الشمالية</string>
+    <string name="method_karachi">كراتشي</string>
+    <string name="asr_shafi">الجمهور</string>
+    <string name="asr_hanafi">الحنفي</string>
+    <string name="qibla_aligned_label">تمت المحاذاة نحو القبلة</string>
+    <string name="qibla_no_sensor_note">الجهاز لا يحتوي على مستشعر بوصلة؛ يُعرض الاتجاه بالدرجات.</string>
+    <string name="prayer_next_countdown_format">الصلاة القادمة: %1$s بعد %2$s س و %3$s د</string>
+    <string name="stats_heatmap_title">نشاط القراءة خلال ٩٠ يومًا</string>
+    <string name="stats_mercy_note">سلسلة الرحمة تحفظ استمراريتك مع يوم راحة أسبوعي.</string>
+    <string name="stats_share_harvest">مشاركة بطاقة حصاد الشهر</string>
+    <string name="harvest_card_title">حصاد الشهر في مشكاة</string>
+    <string name="notif_channel_daily_name">إشعارات مشكاة اليومية</string>
+    <string name="notif_channel_daily_desc">آية اليوم وحديث اليوم وأذكار الصباح والمساء وسورة الكهف يوم الجمعة.</string>
+    <string name="notif_daily_ayah_title">آية اليوم</string>
+    <string name="notif_daily_hadith_title">حديث اليوم</string>
+    <string name="notif_adhkar_title">تذكير الأذكار</string>
+    <string name="notif_adhkar_body">لا تنسَ أذكار الصباح والمساء لطمأنينة قلبك.</string>
+    <string name="notif_friday_kahf_title">نور ما بين الجمعتين</string>
+    <string name="notif_friday_kahf_body">تذكير بقراءة سورة الكهف اليوم.</string>
+    <string name="notif_test_title">اختبار إشعار مشكاة</string>
+    <string name="notif_test_body">الإشعارات اليومية تعمل بنجاح وتعمل دون إنترنت.</string>
+    <string name="notif_test_button">جرّب إشعار الآن</string>
+</resources>

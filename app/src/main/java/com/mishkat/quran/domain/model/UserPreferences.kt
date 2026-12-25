@@ -25,7 +25,11 @@ data class UserPreferences(
     val quranFontSizeSp: Float = DEFAULT_FONT_SIZE_SP,
     val readingMode: ReadingMode = ReadingMode.PAGES,
     val circadianPaperMode: Boolean = false,
-    val qiyamAutoScrollSpeed: Float = DEFAULT_QIYAM_SCROLL_SPEED
+    val qiyamAutoScrollSpeed: Float = DEFAULT_QIYAM_SCROLL_SPEED,
+    val tajweedColorsEnabled: Boolean = false,
+    val hifzNewPortion: String = "",
+    val hifzNearReview: String = "",
+    val hifzFarReview: String = ""
 ) {
     companion object {
         const val MIN_DAILY_WIRD_PAGES = 1

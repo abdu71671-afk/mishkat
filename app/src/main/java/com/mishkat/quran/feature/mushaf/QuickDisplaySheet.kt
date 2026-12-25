@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AutoStories
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
@@ -25,6 +27,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.mishkat.quran.R
 import com.mishkat.quran.core.components.MishkatCard
+import com.mishkat.quran.core.components.MishkatSecondaryButton
 import com.mishkat.quran.core.theme.MishkatThemeTokens
 import com.mishkat.quran.domain.model.MishkatThemeMode
 import com.mishkat.quran.domain.model.ReadingMode
@@ -41,6 +44,8 @@ fun QuickDisplaySheet(
     onChangeFontSize: (Float) -> Unit,
     onChangeReadingMode: (ReadingMode) -> Unit,
     onToggleCircadian: (Boolean) -> Unit,
+    onToggleTajweed: (Boolean) -> Unit,
+    onOpenTajweedGuide: () -> Unit,
     onToggleQiyam: (Boolean) -> Unit
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
@@ -65,7 +70,6 @@ fun QuickDisplaySheet(
                 color = MaterialTheme.colorScheme.onBackground
             )
 
-            // الثيمات الأربعة
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(spacing.xs),
                 verticalArrangement = Arrangement.spacedBy(spacing.xs)
@@ -79,7 +83,6 @@ fun QuickDisplaySheet(
                 }
             }
 
-            // وضع القراءة (الصفحات / المتدفق)
             Text(
                 text = stringResource(R.string.display_reading_mode_title),
                 style = MaterialTheme.typography.titleMedium,
@@ -98,7 +101,6 @@ fun QuickDisplaySheet(
                 )
             }
 
-            // حجم الخط (18sp - 40sp)
             MishkatCard(modifier = Modifier.fillMaxWidth()) {
                 Text(
                     text = stringResource(
@@ -116,7 +118,45 @@ fun QuickDisplaySheet(
                 )
             }
 
-            // الإضاءة الحيوية التلقائية
+            // ألوان التجويد التفاعلية
+            MishkatCard(
+                onClick = { onToggleTajweed(!preferences.tajweedColorsEnabled) },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = stringResource(R.string.display_tajweed_title),
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onSurface
+                        )
+                        Text(
+                            text = stringResource(R.string.display_tajweed_desc),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Switch(
+                        checked = preferences.tajweedColorsEnabled,
+                        onCheckedChange = onToggleTajweed
+                    )
+                }
+                Spacer(modifier = Modifier.height(spacing.xs))
+                MishkatSecondaryButton(
+                    text = stringResource(R.string.tajweed_open_guide_button),
+                    leadingIcon = Icons.Rounded.AutoStories,
+                    onClick = {
+                        onDismiss()
+                        onOpenTajweedGuide()
+                    },
+                    modifier = Modifier.fillMaxWidth()
+                )
+            }
+
             MishkatCard(
                 onClick = { onToggleCircadian(!preferences.circadianPaperMode) },
                 modifier = Modifier.fillMaxWidth()
@@ -145,7 +185,6 @@ fun QuickDisplaySheet(
                 }
             }
 
-            // وضع القيام الليلي
             MishkatCard(
                 onClick = { onToggleQiyam(!isQiyamActive) },
                 modifier = Modifier.fillMaxWidth()

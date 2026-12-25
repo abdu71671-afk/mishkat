@@ -60,6 +60,7 @@ import com.mishkat.quran.core.components.MishkatCard
 import com.mishkat.quran.core.components.MishkatSecondaryButton
 import com.mishkat.quran.core.components.WarmSkeletonCardGroup
 import com.mishkat.quran.core.share.VerseCardExporter
+import com.mishkat.quran.core.share.VerseCardTemplate
 import com.mishkat.quran.core.theme.MishkatThemeTokens
 import com.mishkat.quran.core.theme.QuranVerseTextStyle
 import com.mishkat.quran.domain.model.Ayah
@@ -88,6 +89,7 @@ fun AyahContextualBottomSheet(
     var showBookmarkPicker by remember { mutableStateOf(false) }
     var showTadabburDialog by remember { mutableStateOf(false) }
     var showWordInspector by remember { mutableStateOf(false) }
+    var showShareTemplates by remember { mutableStateOf(false) }
     var tadabburInput by remember { mutableStateOf("") }
     var feedbackRes by remember { mutableStateOf<Int?>(null) }
 
@@ -289,17 +291,7 @@ fun AyahContextualBottomSheet(
                 MishkatSecondaryButton(
                     text = stringResource(R.string.ayah_action_share_card),
                     leadingIcon = Icons.Rounded.Share,
-                    onClick = {
-                        val res = VerseCardExporter.shareVerseCard(
-                            context = context,
-                            surahNameArabic = state.surahNameArabic,
-                            ayahNumber = state.ayah.ayahNumber,
-                            textUthmani = state.ayah.textUthmani
-                        )
-                        if (res.isFailure) {
-                            feedbackRes = R.string.share_card_error
-                        }
-                    },
+                    onClick = { showShareTemplates = !showShareTemplates },
                     modifier = Modifier.weight(1f)
                 )
                 MishkatSecondaryButton(
@@ -308,6 +300,47 @@ fun AyahContextualBottomSheet(
                     onClick = { showWordInspector = true },
                     modifier = Modifier.weight(1f)
                 )
+            }
+
+
+            if (showShareTemplates) {
+                MishkatCard(modifier = Modifier.fillMaxWidth()) {
+                    Text(
+                        text = stringResource(R.string.share_card_templates_title),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Spacer(modifier = Modifier.height(spacing.xs))
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        val templates = listOf(
+                            VerseCardTemplate.WARM_PARCHMENT to R.string.share_template_warm,
+                            VerseCardTemplate.ROYAL_EMERALD to R.string.share_template_emerald,
+                            VerseCardTemplate.NIGHT_BLACK to R.string.share_template_night
+                        )
+                        templates.forEach { (tpl, labelRes) ->
+                            FilterChip(
+                                selected = false,
+                                onClick = {
+                                    val res = VerseCardExporter.shareVerseCard(
+                                        context = context,
+                                        surahNameArabic = state.surahNameArabic,
+                                        ayahNumber = state.ayah.ayahNumber,
+                                        textUthmani = state.ayah.textUthmani,
+                                        template = tpl
+                                    )
+                                    if (res.isFailure) {
+                                        feedbackRes = R.string.share_card_error
+                                    }
+                                    showShareTemplates = false
+                                },
+                                label = { Text(text = stringResource(labelRes)) }
+                            )
+                        }
+                    }
+                }
             }
 
             // معاينة فورية للتفسير الميسر مع ذكر المصدر

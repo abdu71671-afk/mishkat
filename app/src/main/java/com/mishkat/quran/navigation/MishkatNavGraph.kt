@@ -40,7 +40,13 @@ import com.mishkat.quran.domain.repository.QuranRepository
 import com.mishkat.quran.feature.audio.AudioScreen
 import com.mishkat.quran.feature.audio.CommuteModeScreen
 import com.mishkat.quran.feature.audio.OfflineDownloadManagerScreen
+import com.mishkat.quran.feature.hifz.HifzQuizScreen
 import com.mishkat.quran.feature.hifz.HifzSessionScreen
+import com.mishkat.quran.feature.tajweed.TajweedGuideScreen
+import com.mishkat.quran.feature.tools.AdhkarTasbihScreen
+import com.mishkat.quran.feature.tools.HadithLibraryScreen
+import com.mishkat.quran.feature.tools.PrayerQiblaScreen
+import com.mishkat.quran.feature.tools.ReadingStatsScreen
 import com.mishkat.quran.feature.home.HomeScreen
 import com.mishkat.quran.feature.home.HomeViewModel
 import com.mishkat.quran.feature.khatmah.KhatmahPlannerScreen
@@ -72,10 +78,12 @@ fun MishkatNavGraph(
     onChangeReadingMode: (ReadingMode) -> Unit,
     onToggleCircadian: (Boolean) -> Unit,
     onChangeQiyamSpeed: (Float) -> Unit,
-    onCompleteOnboarding: () -> Unit,
+    onToggleTajweed: (Boolean) -> Unit,
+    onCompleteOnboarding: suspend () -> Unit,
     onResetOnboarding: () -> Unit
 ) {
     val rootNavController = rememberNavController()
+    val rootScope = rememberCoroutineScope()
 
     NavHost(
         navController = rootNavController,
@@ -105,10 +113,12 @@ fun MishkatNavGraph(
                 onSelectDailyWird = onSelectDailyWird,
                 onUpdateReminder = onUpdateReminder,
                 onComplete = {
-                    onCompleteOnboarding()
-                    rootNavController.navigate(MishkatDestination.MainShell.route) {
-                        popUpTo(MishkatDestination.Onboarding.route) { inclusive = true }
-                        launchSingleTop = true
+                    rootScope.launch {
+                        onCompleteOnboarding()
+                        rootNavController.navigate(MishkatDestination.MainShell.route) {
+                            popUpTo(MishkatDestination.Onboarding.route) { inclusive = true }
+                            launchSingleTop = true
+                        }
                     }
                 }
             )
@@ -132,6 +142,7 @@ fun MishkatNavGraph(
                 onChangeReadingMode = onChangeReadingMode,
                 onToggleCircadian = onToggleCircadian,
                 onChangeQiyamSpeed = onChangeQiyamSpeed,
+                onToggleTajweed = onToggleTajweed,
                 onReplayOnboarding = {
                     onResetOnboarding()
                     rootNavController.navigate(MishkatDestination.Onboarding.route) {
@@ -162,6 +173,7 @@ private fun MainAdaptiveShell(
     onChangeReadingMode: (ReadingMode) -> Unit,
     onToggleCircadian: (Boolean) -> Unit,
     onChangeQiyamSpeed: (Float) -> Unit,
+    onToggleTajweed: (Boolean) -> Unit,
     onReplayOnboarding: () -> Unit
 ) {
     val context = LocalContext.current
@@ -178,6 +190,12 @@ private fun MainAdaptiveShell(
         MishkatDestination.DownloadManager.route,
         MishkatDestination.KhatmahPlanner.route,
         MishkatDestination.HifzSession.route,
+        MishkatDestination.HifzQuiz.route,
+        MishkatDestination.TajweedGuide.route,
+        MishkatDestination.AdhkarTasbih.route,
+        MishkatDestination.HadithLibrary.route,
+        MishkatDestination.PrayerQibla.route,
+        MishkatDestination.ReadingStats.route,
         MishkatDestination.Settings.route
     )
     val showChrome = !isFullScreenSubRoute && !(currentRoute == AppTab.MUSHAF.route && isReaderImmersive)
@@ -278,7 +296,22 @@ private fun MainAdaptiveShell(
                             onOpenHifz = {
                                 tabNavController.navigate(MishkatDestination.HifzSession.route) { launchSingleTop = true }
                             },
-                            onOpenLibrary = { navigateToTab(AppTab.LIBRARY) }
+                            onOpenLibrary = { navigateToTab(AppTab.LIBRARY) },
+                            onOpenHifzQuiz = {
+                                tabNavController.navigate(MishkatDestination.HifzQuiz.route) { launchSingleTop = true }
+                            },
+                            onOpenTajweedGuide = {
+                                tabNavController.navigate(MishkatDestination.TajweedGuide.route) { launchSingleTop = true }
+                            },
+                            onOpenAdhkarTasbih = {
+                                tabNavController.navigate(MishkatDestination.AdhkarTasbih.route) { launchSingleTop = true }
+                            },
+                            onOpenPrayerQibla = {
+                                tabNavController.navigate(MishkatDestination.PrayerQibla.route) { launchSingleTop = true }
+                            },
+                            onOpenReadingStats = {
+                                tabNavController.navigate(MishkatDestination.ReadingStats.route) { launchSingleTop = true }
+                            }
                         )
                     }
                     composable(MishkatDestination.Search.route) {
@@ -311,7 +344,12 @@ private fun MainAdaptiveShell(
                             onChangeFontSize = onChangeFontSize,
                             onChangeReadingMode = onChangeReadingMode,
                             onToggleCircadian = onToggleCircadian,
+                            onToggleTajweed = onToggleTajweed,
+                            onOpenTajweedGuide = {
+                                tabNavController.navigate(MishkatDestination.TajweedGuide.route) { launchSingleTop = true }
+                            },
                             onChangeQiyamSpeed = onChangeQiyamSpeed,
+                onToggleTajweed = onToggleTajweed,
                             onPersistLastRead = onUpdateLastRead,
                             activeAudioSurahId = if (audioState.hasActiveSession) audioState.currentSurahId else null,
                             activeAudioAyahNumber = if (audioState.hasActiveSession) audioState.currentAyahNumber else null,
@@ -417,7 +455,53 @@ private fun MainAdaptiveShell(
                         HifzSessionScreen(
                             surahs = allSurahs,
                             dueReviews = dueHifzReviews,
+                            hifzNewPortion = preferences.hifzNewPortion,
+                            hifzNearReview = preferences.hifzNearReview,
+                            hifzFarReview = preferences.hifzFarReview,
+                            onSaveHifzPlan = { newP, nearR, farR ->
+                                scope.launch { preferencesDataStore.setHifzPlan(newP, nearR, farR) }
+                            },
+                            onOpenQuiz = {
+                                tabNavController.navigate(MishkatDestination.HifzQuiz.route) { launchSingleTop = true }
+                            },
                             quranRepository = quranRepository,
+                            onBack = { tabNavController.popBackStack() }
+                        )
+                    }
+                    composable(MishkatDestination.HifzQuiz.route) {
+                        HifzQuizScreen(
+                            surahs = allSurahs,
+                            quranRepository = quranRepository,
+                            onBack = { tabNavController.popBackStack() }
+                        )
+                    }
+                    composable(MishkatDestination.TajweedGuide.route) {
+                        TajweedGuideScreen(
+                            isDark = preferences.themeMode.isDark,
+                            quranRepository = quranRepository,
+                            onBack = { tabNavController.popBackStack() }
+                        )
+                    }
+                    composable(MishkatDestination.AdhkarTasbih.route) {
+                        AdhkarTasbihScreen(
+                            onOpenHadith = {
+                                tabNavController.navigate(MishkatDestination.HadithLibrary.route) { launchSingleTop = true }
+                            },
+                            onBack = { tabNavController.popBackStack() }
+                        )
+                    }
+                    composable(MishkatDestination.HadithLibrary.route) {
+                        HadithLibraryScreen(onBack = { tabNavController.popBackStack() })
+                    }
+                    composable(MishkatDestination.PrayerQibla.route) {
+                        PrayerQiblaScreen(onBack = { tabNavController.popBackStack() })
+                    }
+                    composable(MishkatDestination.ReadingStats.route) {
+                        ReadingStatsScreen(
+                            preferences = preferences,
+                            bookmarksCount = allBookmarks.size,
+                            tadabburNotesCount = allTadabburNotes.size,
+                            dueHifzCount = dueHifzReviews.size,
                             onBack = { tabNavController.popBackStack() }
                         )
                     }
@@ -453,8 +537,13 @@ private fun MainAdaptiveShell(
                             backupManager = backupManager,
                             onSelectTheme = onSelectTheme,
                             onToggleCircadian = onToggleCircadian,
+                            onToggleTajweed = onToggleTajweed,
+                            onOpenTajweedGuide = {
+                                tabNavController.navigate(MishkatDestination.TajweedGuide.route) { launchSingleTop = true }
+                            },
                             onChangeFontSize = onChangeFontSize,
                             onChangeReadingMode = onChangeReadingMode,
+
                             onSelectDefaultReciter = { reciterId ->
                                 audioController.selectReciter(reciterId)
                                 scope.launch { preferencesDataStore.setDefaultReciterId(reciterId) }

@@ -25,7 +25,9 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
@@ -60,6 +62,11 @@ import kotlinx.coroutines.launch
 fun HifzSessionScreen(
     surahs: List<Surah>,
     dueReviews: List<HifzReview>,
+    hifzNewPortion: String,
+    hifzNearReview: String,
+    hifzFarReview: String,
+    onSaveHifzPlan: (String, String, String) -> Unit,
+    onOpenQuiz: () -> Unit,
     quranRepository: QuranRepository,
     onBack: () -> Unit
 ) {
@@ -74,6 +81,9 @@ fun HifzSessionScreen(
     var revealedAyahIds by remember { mutableStateOf<Set<Int>>(emptySet()) }
     var mutashabihatTarget by remember { mutableStateOf<Ayah?>(null) }
     var mutashabihatMatches by remember { mutableStateOf<List<AyahWithSurah>>(emptyList()) }
+    var newPortionDraft by remember(hifzNewPortion) { mutableStateOf(hifzNewPortion) }
+    var nearReviewDraft by remember(hifzNearReview) { mutableStateOf(hifzNearReview) }
+    var farReviewDraft by remember(hifzFarReview) { mutableStateOf(hifzFarReview) }
 
     val quickSurahs = remember(surahs) { surahs.filter { it.id in listOf(1, 36, 55, 67, 78, 112) } }
 
@@ -141,6 +151,64 @@ fun HifzSessionScreen(
             }
         }
 
+
+        // خطة الحفظ المنهجية: جديد (سبق) / قريب (سبقي) / بعيد (منزل)
+        MishkatCard(modifier = Modifier.fillMaxWidth()) {
+            Text(
+                text = stringResource(R.string.hifz_plan_title),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.primary
+            )
+            Spacer(modifier = Modifier.height(spacing.xs))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(spacing.xs)
+            ) {
+                OutlinedTextField(
+                    value = newPortionDraft,
+                    onValueChange = { newPortionDraft = it },
+                    label = { Text(text = stringResource(R.string.hifz_plan_new_label)) },
+                    singleLine = true,
+                    modifier = Modifier.weight(1f)
+                )
+                OutlinedTextField(
+                    value = nearReviewDraft,
+                    onValueChange = { nearReviewDraft = it },
+                    label = { Text(text = stringResource(R.string.hifz_plan_near_label)) },
+                    singleLine = true,
+                    modifier = Modifier.weight(1f)
+                )
+                OutlinedTextField(
+                    value = farReviewDraft,
+                    onValueChange = { farReviewDraft = it },
+                    label = { Text(text = stringResource(R.string.hifz_plan_far_label)) },
+                    singleLine = true,
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            Spacer(modifier = Modifier.height(spacing.xs))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(spacing.xs)
+            ) {
+                MishkatSecondaryButton(
+                    text = stringResource(R.string.hifz_plan_save),
+                    leadingIcon = Icons.Rounded.CheckCircle,
+                    onClick = {
+                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                        onSaveHifzPlan(newPortionDraft.trim(), nearReviewDraft.trim(), farReviewDraft.trim())
+                    },
+                    modifier = Modifier.weight(1f)
+                )
+                MishkatSecondaryButton(
+                    text = stringResource(R.string.hifz_open_quiz),
+                    leadingIcon = Icons.Rounded.Quiz,
+                    onClick = onOpenQuiz,
+                    modifier = Modifier.weight(1f)
+                )
+            }
+        }
+
         // اختيار السورة ووضع الإخفاء
         if (quickSurahs.isNotEmpty()) {
             FlowRow(
@@ -200,7 +268,7 @@ fun HifzSessionScreen(
             items(ayahs, key = { it.id }) { ayah ->
                 val isRevealed = revealedAyahIds.contains(ayah.id)
                 val maskedText = remember(ayah.textUthmani, fullMaskMode) {
-                    val words = ayah.textUthmani.split(Regex("\\s+"))
+                    val words = ayah.textUthmani.split(Regex("""\s+"""))
                     if (fullMaskMode) "••• ••• •••"
                     else "${words.firstOrNull().orEmpty()} ••• •••"
                 }

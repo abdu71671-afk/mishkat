@@ -12,76 +12,30 @@ data class ReciterInfo(
 
 object VerifiedReciters {
     val all: List<ReciterInfo> = listOf(
-        ReciterInfo(
-            id = "husary",
-            nameArabic = "محمود خليل الحصري",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Husary_128kbps",
-            bitrateArabic = "جودة عالية"
-        ),
-        ReciterInfo(
-            id = "minshawi",
-            nameArabic = "محمد صديق المنشاوي",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Minshawy_Murattal_128kbps",
-            bitrateArabic = "جودة عالية"
-        ),
-        ReciterInfo(
-            id = "abdulbasit",
-            nameArabic = "عبد الباسط عبد الصمد",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Abdul_Basit_Murattal_192kbps",
-            bitrateArabic = "جودة فائقة"
-        ),
-        ReciterInfo(
-            id = "alafasy",
-            nameArabic = "مشاري راشد العفاسي",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Alafasy_128kbps",
-            bitrateArabic = "جودة عالية"
-        ),
-        ReciterInfo(
-            id = "maher",
-            nameArabic = "ماهر المعيقلي",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "MaherAlMuaiqly128kbps",
-            bitrateArabic = "جودة عالية"
-        ),
-        ReciterInfo(
-            id = "yasser",
-            nameArabic = "ياسر الدوسري",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Yasser_Ad-Dussary_128kbps",
-            bitrateArabic = "جودة عالية"
-        ),
-        ReciterInfo(
-            id = "sudais",
-            nameArabic = "عبد الرحمن السديس",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Abdurrahmaan_As-Sudais_192kbps",
-            bitrateArabic = "جودة فائقة"
-        ),
-        ReciterInfo(
-            id = "ayman",
-            nameArabic = "أيمن رشدي سويد",
-            styleArabic = "معلّم — حفص عن عاصم",
-            everyAyahFolder = "Ayman_Sowaid_64kbps",
-            bitrateArabic = "جودة متوسطة"
-        ),
-        ReciterInfo(
-            id = "ghamadi",
-            nameArabic = "سعد الغامدي",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Ghamadi_40kbps",
-            bitrateArabic = "حجم خفيف"
-        ),
-        ReciterInfo(
-            id = "ayyoub",
-            nameArabic = "محمد أيوب",
-            styleArabic = "مرتّل — حفص عن عاصم",
-            everyAyahFolder = "Muhammad_Ayyoub_128kbps",
-            bitrateArabic = "جودة عالية"
-        )
+        ReciterInfo("husary", "محمود خليل الحصري", "مرتّل — حفص عن عاصم", "Husary_128kbps", "جودة عالية"),
+        ReciterInfo("husary_mujawwad", "محمود خليل الحصري (مجود)", "مجوّد — حفص عن عاصم", "Husary_Mujawwad_64kbps", "جودة متوسطة"),
+        ReciterInfo("minshawi", "محمد صديق المنشاوي", "مرتّل — حفص عن عاصم", "Minshawy_Murattal_128kbps", "جودة عالية"),
+        ReciterInfo("minshawi_mujawwad", "محمد صديق المنشاوي (مجود)", "مجوّد — حفص عن عاصم", "Minshawy_Mujawwad_192kbps", "جودة فائقة"),
+        ReciterInfo("abdulbasit", "عبد الباسط عبد الصمد", "مرتّل — حفص عن عاصم", "Abdul_Basit_Murattal_192kbps", "جودة فائقة"),
+        ReciterInfo("abdulbasit_mujawwad", "عبد الباسط عبد الصمد (مجود)", "مجوّد — حفص عن عاصم", "Abdul_Basit_Mujawwad_128kbps", "جودة عالية"),
+        ReciterInfo("alafasy", "مشاري راشد العفاسي", "مرتّل — حفص عن عاصم", "Alafasy_128kbps", "جودة عالية"),
+        ReciterInfo("maher", "ماهر المعيقلي", "مرتّل — حفص عن عاصم", "MaherAlMuaiqly128kbps", "جودة عالية"),
+        ReciterInfo("yasser", "ياسر الدوسري", "مرتّل — حفص عن عاصم", "Yasser_Ad-Dussary_128kbps", "جودة عالية"),
+        ReciterInfo("qatami", "ناصر القطامي", "مرتّل — حفص عن عاصم", "Nasser_Alqatami_128kbps", "جودة عالية"),
+        ReciterInfo("sudais", "عبد الرحمن السديس", "مرتّل — حفص عن عاصم", "Abdurrahmaan_As-Sudais_192kbps", "جودة فائقة"),
+        ReciterInfo("shuraim", "سعود الشريم", "مرتّل — حفص عن عاصم", "Saood_ash-Shuraym_128kbps", "جودة عالية"),
+        ReciterInfo("ayman", "أيمن رشدي سويد", "معلّم — حفص عن عاصم", "Ayman_Sowaid_64kbps", "جودة متوسطة"),
+        ReciterInfo("ghamadi", "سعد الغامدي", "مرتّل — حفص عن عاصم", "Ghamadi_40kbps", "حجم خفيف"),
+        ReciterInfo("ayyoub", "محمد أيوب", "مرتّل — حفص عن عاصم", "Muhammad_Ayyoub_128kbps", "جودة عالية"),
+        ReciterInfo("fares", "فارس عباد", "مرتّل — حفص عن عاصم", "Fares_Abbad_64kbps", "جودة متوسطة"),
+        ReciterInfo("ajamy", "أحمد بن علي العجمي", "مرتّل — حفص عن عاصم", "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net", "جودة عالية"),
+        ReciterInfo("hudhaify", "علي بن عبد الرحمن الحذيفي", "مرتّل — حفص عن عاصم", "Hudhaify_128kbps", "جودة عالية"),
+        ReciterInfo("rifai", "هاني الرفاعي", "مرتّل — حفص عن عاصم", "Hani_Rifai_192kbps", "جودة فائقة"),
+        ReciterInfo("banna", "محمود علي البنا", "مرتّل — حفص عن عاصم", "mahmoud_ali_al_banna_32kbps", "حجم خفيف"),
+        ReciterInfo("jibreel", "محمد جبريل", "مرتّل — حفص عن عاصم", "Muhammad_Jibreel_128kbps", "جودة عالية"),
+        ReciterInfo("tablawi", "محمد محمود الطبلاوي", "مرتّل — حفص عن عاصم", "Mohammad_al_Tablaway_128kbps", "جودة عالية"),
+        ReciterInfo("basfar", "عبد الله بصفر", "مرتّل — حفص عن عاصم", "Abdullah_Basfar_192kbps", "جودة فائقة"),
+        ReciterInfo("juhany", "عبد الله عواد الجهني", "مرتّل — حفص عن عاصم", "Abdullaah_3awwaad_Al-Juhaynee_128kbps", "جودة عالية")
     )
 
     fun byId(id: String): ReciterInfo = all.firstOrNull { it.id == id } ?: all.first()

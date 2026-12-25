@@ -52,6 +52,10 @@ class PreferencesDataStore(private val context: Context) : PreferencesGateway {
         val READING_MODE = stringPreferencesKey("reading_mode")
         val CIRCADIAN_PAPER_MODE = booleanPreferencesKey("circadian_paper_mode")
         val QIYAM_SCROLL_SPEED = floatPreferencesKey("qiyam_scroll_speed")
+        val TAJWEED_COLORS_ENABLED = booleanPreferencesKey("tajweed_colors_enabled")
+        val HIFZ_NEW_PORTION = stringPreferencesKey("hifz_new_portion")
+        val HIFZ_NEAR_REVIEW = stringPreferencesKey("hifz_near_review")
+        val HIFZ_FAR_REVIEW = stringPreferencesKey("hifz_far_review")
     }
 
     override val userPreferences: Flow<UserPreferences> = context.mishkatDataStore.data
@@ -88,7 +92,11 @@ class PreferencesDataStore(private val context: Context) : PreferencesGateway {
                 readingMode = ReadingMode.fromStorageKey(prefs[Keys.READING_MODE]),
                 circadianPaperMode = prefs[Keys.CIRCADIAN_PAPER_MODE] ?: false,
                 qiyamAutoScrollSpeed = (prefs[Keys.QIYAM_SCROLL_SPEED] ?: UserPreferences.DEFAULT_QIYAM_SCROLL_SPEED)
-                    .coerceIn(UserPreferences.MIN_QIYAM_SCROLL_SPEED, UserPreferences.MAX_QIYAM_SCROLL_SPEED)
+                    .coerceIn(UserPreferences.MIN_QIYAM_SCROLL_SPEED, UserPreferences.MAX_QIYAM_SCROLL_SPEED),
+                tajweedColorsEnabled = prefs[Keys.TAJWEED_COLORS_ENABLED] ?: false,
+                hifzNewPortion = prefs[Keys.HIFZ_NEW_PORTION].orEmpty(),
+                hifzNearReview = prefs[Keys.HIFZ_NEAR_REVIEW].orEmpty(),
+                hifzFarReview = prefs[Keys.HIFZ_FAR_REVIEW].orEmpty()
             )
         }
 
@@ -156,6 +164,18 @@ class PreferencesDataStore(private val context: Context) : PreferencesGateway {
     override suspend fun setQiyamAutoScrollSpeed(speed: Float) {
         context.mishkatDataStore.edit {
             it[Keys.QIYAM_SCROLL_SPEED] = speed.coerceIn(UserPreferences.MIN_QIYAM_SCROLL_SPEED, UserPreferences.MAX_QIYAM_SCROLL_SPEED)
+        }
+    }
+
+    override suspend fun setTajweedColorsEnabled(enabled: Boolean) {
+        context.mishkatDataStore.edit { it[Keys.TAJWEED_COLORS_ENABLED] = enabled }
+    }
+
+    override suspend fun setHifzPlan(newPortion: String, nearReview: String, farReview: String) {
+        context.mishkatDataStore.edit {
+            it[Keys.HIFZ_NEW_PORTION] = newPortion
+            it[Keys.HIFZ_NEAR_REVIEW] = nearReview
+            it[Keys.HIFZ_FAR_REVIEW] = farReview
         }
     }
 

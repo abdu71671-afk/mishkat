@@ -1,25 +1,24 @@
 package com.mishkat.quran.core.theme
-import com.mishkat.quran.R
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
+import com.mishkat.quran.R
 
 /**
  * خط واجهة المستخدم العربي.
- * لتفعيل IBM Plex Sans Arabic بعد وضع ملفات الخط داخل res/font/:
- * استبدل FontFamily.SansSerif بتعريف FontFamily(Font(R.font.ibm_plex_sans_arabic_regular, ...))
  */
 val MishkatUiFontFamily: FontFamily = FontFamily.SansSerif
 
 /**
- * خط النص القرآني العثماني.
- * لتفعيل KFGQPC Uthmanic Script HAFS بعد وضع ملف الخط داخل res/font/:
- * استبدل FontFamily.Serif بتعريف FontFamily(Font(R.font.kfgqpc_uthmanic_script_hafs))
+ * خط النص القرآني العثماني المدمج (أميري قرآن).
  */
-val MishkatQuranFontFamily: FontFamily = FontFamily.Serif
+val MishkatQuranFontFamily: FontFamily = FontFamily(
+    Font(resId = R.font.amiri_quran, weight = FontWeight.Normal)
+)
 
 val MishkatTypography = Typography(
     displaySmall = TextStyle(
@@ -88,5 +87,5 @@ val QuranVerseTextStyle = TextStyle(
     fontFamily = MishkatQuranFontFamily,
     fontWeight = FontWeight.Normal,
     fontSize = 24.sp,
-    lineHeight = 46.sp
+    lineHeight = 48.sp
 )

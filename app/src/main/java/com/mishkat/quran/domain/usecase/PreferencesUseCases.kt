@@ -20,6 +20,8 @@ interface PreferencesGateway {
     suspend fun setReadingMode(mode: ReadingMode)
     suspend fun setCircadianPaperMode(enabled: Boolean)
     suspend fun setQiyamAutoScrollSpeed(speed: Float)
+    suspend fun setTajweedColorsEnabled(enabled: Boolean)
+    suspend fun setHifzPlan(newPortion: String, nearReview: String, farReview: String)
     suspend fun setKhatmahTargetDays(days: Int, dailyPages: Int)
     suspend fun markKhatmahWirdDone(nextStartPage: Int, completedPagesToday: Int, newStreakDays: Int, epochDay: Long)
     suspend fun setMercyStreakEnabled(enabled: Boolean)

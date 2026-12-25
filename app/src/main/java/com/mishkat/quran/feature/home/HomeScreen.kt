@@ -16,7 +16,17 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.BarChart
+import androidx.compose.material.icons.rounded.BookmarkAdded
+import androidx.compose.material.icons.rounded.EditNote
+import androidx.compose.material.icons.rounded.Explore
+import androidx.compose.material.icons.rounded.MenuBook
+import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.School
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.Icon
@@ -61,7 +71,12 @@ fun HomeScreen(
     onPlaySurahInAudio: (surah: Surah) -> Unit,
     onOpenKhatmah: () -> Unit,
     onOpenHifz: () -> Unit,
-    onOpenLibrary: () -> Unit
+    onOpenLibrary: () -> Unit,
+    onOpenHifzQuiz: () -> Unit,
+    onOpenTajweedGuide: () -> Unit,
+    onOpenAdhkarTasbih: () -> Unit,
+    onOpenPrayerQibla: () -> Unit,
+    onOpenReadingStats: () -> Unit
 ) {
     var showIntegrityDialog by rememberSaveable { mutableStateOf(false) }
     val spacing = MishkatThemeTokens.spacing
@@ -248,6 +263,41 @@ fun HomeScreen(
             }
         }
 
+
+        // شبكة أدوات مشكاة السريعة (٨ أدوات فعّالة)
+        Column(verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
+            Text(
+                text = stringResource(R.string.home_quick_tools_title),
+                style = MaterialTheme.typography.titleLarge,
+                color = MaterialTheme.colorScheme.onBackground
+            )
+            val tools = listOf(
+                Triple(R.string.tool_khatmah, Icons.Rounded.BookmarkAdded, onOpenKhatmah),
+                Triple(R.string.tool_hifz_studio, Icons.Rounded.School, onOpenHifz),
+                Triple(R.string.tool_mutashabihat_quiz, Icons.Rounded.Quiz, onOpenHifzQuiz),
+                Triple(R.string.tool_tajweed_guide, Icons.Rounded.MenuBook, onOpenTajweedGuide),
+                Triple(R.string.tool_adhkar_tasbih, Icons.Rounded.AutoAwesome, onOpenAdhkarTasbih),
+                Triple(R.string.tool_prayer_qibla, Icons.Rounded.Explore, onOpenPrayerQibla),
+                Triple(R.string.tool_tadabbur_journal, Icons.Rounded.EditNote, onOpenLibrary),
+                Triple(R.string.tool_reading_stats, Icons.Rounded.BarChart, onOpenReadingStats)
+            )
+            tools.chunked(2).forEach { pair ->
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(spacing.xs)
+                ) {
+                    pair.forEach { (labelRes, icon, action) ->
+                        QuickToolTile(
+                            label = stringResource(labelRes),
+                            icon = icon,
+                            onClick = action,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                }
+            }
+        }
+
         // قائمة السور المفضلة السريعة
         Column(verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
             Text(
@@ -398,5 +448,50 @@ private fun GoldProgressRing(
             style = MaterialTheme.typography.labelLarge,
             color = textColor
         )
+    }
+}
+
+
+@Composable
+private fun QuickToolTile(
+    label: String,
+    icon: ImageVector,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val extended = MishkatThemeTokens.colors
+    val spacing = MishkatThemeTokens.spacing
+    MishkatCard(
+        onClick = onClick,
+        modifier = modifier
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(spacing.xs)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(36.dp)
+                    .clip(CircleShape)
+                    .background(extended.goldContainer),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = icon,
+                    contentDescription = label,
+                    tint = extended.onGoldContainer,
+                    modifier = Modifier.size(20.dp)
+                )
+            }
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelLarge,
+                color = MaterialTheme.colorScheme.onSurface,
+                textAlign = TextAlign.Start,
+                maxLines = 2,
+                modifier = Modifier.weight(1f)
+            )
+        }
     }
 }
