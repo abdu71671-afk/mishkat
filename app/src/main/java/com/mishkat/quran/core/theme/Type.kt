@@ -1,4 +1,5 @@
 package com.mishkat.quran.core.theme
+import com.mishkat.quran.R
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
