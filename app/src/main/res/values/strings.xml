@@ -1,25 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <!-- الهوية الأساسية -->
+    
     <string name="app_name">مِشْكاة</string>
     <string name="app_tagline">مصحفك الهادئ بدون إعلانات أو تتبع</string>
 
-    <!-- التنقل الرئيسي (4 تبويبات) -->
+    
     <string name="tab_home">الرئيسية</string>
     <string name="tab_mushaf">المصحف</string>
     <string name="tab_audio">الاستماع</string>
     <string name="tab_library">المكتبة</string>
 
-    <!-- درع العمل دون اتصال والمصادر -->
+    
     <string name="offline_shield_label">يعمل دون إنترنت</string>
     <string name="offline_shield_title">ميثاق العمل دون اتصال والنزاهة الدينية</string>
     <string name="offline_shield_body">صُمم تطبيق مِشْكاة ليعمل دون إنترنت ودون أي إعلانات أو أدوات تتبع. تُستمد جميع النصوص القرآنية والتفاسير حصريًا من المصادر الرسمية المدققة: مجمع الملك فهد لطباعة المصحف الشريف، ومنصة القرآن المعتمدة، والتفسير الميسر، مع فحص نزاهة تلقائي لعدد السور والآيات وبصمة قاعدة البيانات.</string>
     <string name="offline_shield_confirm">فهمت</string>
 
-    <!-- شاشة البداية -->
+    
     <string name="splash_subtitle">القراءة الهادئة لكتاب الله</string>
 
-    <!-- شاشات الترحيب (3 خطوات) -->
+    
     <string name="onboarding_skip">تخطي</string>
     <string name="onboarding_next">التالي</string>
     <string name="onboarding_previous">السابق</string>
@@ -47,7 +47,7 @@
     <string name="onboarding_reminder_toggle_off">غير مُفعّل — القراءة بحرية تامة</string>
     <string name="onboarding_reminder_time_label">الوقت المفضل للتذكير</string>
 
-    <!-- أسماء المظاهر الأربعة -->
+    
     <string name="theme_warm_parchment">الورق الدافئ</string>
     <string name="theme_warm_parchment_desc">خلفية ورقية هادئة مريحة للعين نهارًا</string>
     <string name="theme_pure_light">النور الصافي</string>
@@ -57,7 +57,7 @@
     <string name="theme_amoled_qiyam">قيام الليل</string>
     <string name="theme_amoled_qiyam_desc">أسود نقي لشاشات العرض السوداء وتهجد خاشع</string>
 
-    <!-- الشاشة الرئيسية -->
+    
     <string name="home_greeting">السلام عليكم ورحمة الله</string>
     <string name="home_subtitle">أهلًا بك في مِشْكاة</string>
     <string name="home_search_cd">البحث في القرآن الكريم</string>
@@ -90,7 +90,7 @@
     <string name="home_quick_theme_switch">تبديل المظهر</string>
     <string name="home_verify_integrity">فحص نزاهة المصحف</string>
 
-    <!-- شاشة البحث الفوري المستمر -->
+    
     <string name="search_title">البحث في القرآن الكريم</string>
     <string name="search_placeholder">ابحث بكلمة أو اسم سورة أو رقم صفحة...</string>
     <string name="search_clear_cd">مسح البحث</string>
@@ -112,7 +112,7 @@
     <string name="search_db_missing_title">قاعدة بيانات المصحف غير متوفرة</string>
     <string name="search_db_missing_desc">تأكد من وجود ملف قاعدة البيانات المعتمد ثم أعد فحص النزاهة.</string>
 
-    <!-- قارئ المصحف -->
+    
     <string name="mushaf_title">المصحف الشريف</string>
     <string name="mushaf_page_header_format">ص %1$d • جزء %2$d</string>
     <string name="mushaf_index_cd">فهرس السور والأجزاء والصفحات</string>
@@ -133,7 +133,7 @@
     <string name="mushaf_action_verify">تشغيل فحص النزاهة</string>
     <string name="mushaf_action_back_home">العودة إلى الرئيسية</string>
 
-    <!-- القائمة السياقية للآية -->
+    
     <string name="ayah_sheet_title_format">سورة %1$s • الآية %2$d</string>
     <string name="ayah_sheet_meta_format">الصفحة %1$d • الجزء %2$d</string>
     <string name="ayah_action_listen">استماع</string>
@@ -166,7 +166,7 @@
     <string name="share_card_chooser_title">مشاركة بطاقة الآية</string>
     <string name="share_card_error">تعذر تجهيز صورة البطاقة للمشاركة</string>
 
-    <!-- مفتش الكلمة -->
+    
     <string name="word_inspector_title">مفتش الكلمة</string>
     <string name="word_inspector_select_hint">اختر كلمة من الآية لاستعراضها:</string>
     <string name="word_inspector_status_title">حالة المعجم الموثق</string>
@@ -176,7 +176,7 @@
     <string name="word_inspector_tts_unavailable">النطق الصوتي العربي غير متاح على هذا الجهاز حاليًا.</string>
     <string name="word_inspector_close">إغلاق</string>
 
-    <!-- فهرس السور والأجزاء والصفحات -->
+    
     <string name="index_sheet_title">فهرس المصحف</string>
     <string name="index_tab_surahs">السور</string>
     <string name="index_tab_juz">الأجزاء</string>
@@ -186,7 +186,7 @@
     <string name="index_page_jump_button">انتقال</string>
     <string name="index_page_jump_error">أدخل رقمًا صحيحًا بين 1 و604</string>
 
-    <!-- قائمة المظهر السريعة -->
+    
     <string name="display_sheet_title">المظهر وإعدادات القراءة</string>
     <string name="display_reading_mode_title">وضع القراءة</string>
     <string name="display_mode_pages">وضع الصفحات</string>
@@ -197,7 +197,7 @@
     <string name="display_qiyam_toggle_title">تفعيل وضع القيام الليلي</string>
     <string name="display_qiyam_toggle_desc">أسود نقي مع بقاء الشاشة مضاءة وتمرير هادئ</string>
 
-    <!-- شاشة الاستماع -->
+    
     <string name="audio_title">الاستماع</string>
     <string name="audio_selected_surah_format">السورة المختارة: سورة %1$s</string>
     <string name="audio_empty_title">محرك التلاوات الصوتية في المرحلة الرابعة</string>
@@ -205,7 +205,7 @@
     <string name="audio_action_open_mushaf">استعراض المصحف</string>
     <string name="audio_action_open_library">إدارة التفضيلات</string>
 
-    <!-- شاشة المكتبة والتفضيلات -->
+    
     <string name="library_title">المكتبة والتفضيلات</string>
     <string name="library_theme_section">مظهر القراءة</string>
     <string name="library_wird_section">هدف الورد اليومي</string>
@@ -216,7 +216,7 @@
     <string name="library_increase_wird">زيادة صفحة</string>
     <string name="library_privacy_note">لا توجد إعلانات أو أدوات تتبع في مِشْكاة، وجميع إعداداتك محفوظة محليًا على جهازك فقط.</string>
 
-    <!-- نافذة فحص النزاهة -->
+    
     <string name="integrity_dialog_title">تقرير نزاهة قاعدة البيانات</string>
     <string name="integrity_status_pending">قاعدة البيانات غير متوفرة أو لم تُنسخ بعد</string>
     <string name="integrity_status_valid">تم التحقق بنجاح — 114 سورة و6236 آية مطابقة تمامًا</string>
@@ -228,18 +228,18 @@
     <string name="integrity_checksum_short_format">بصمة الملف: %1$s</string>
     <string name="integrity_close">إغلاق</string>
 
-    <!-- أوقات التذكير -->
+    
     <string name="time_fajr">بعد الفجر</string>
     <string name="time_morning">الصباح</string>
     <string name="time_afternoon">العصر</string>
     <string name="time_evening">المساء</string>
     <string name="time_qiyam">قبل النوم</string>
 
-    <!-- أوصاف إمكانية الوصول -->
+    
     <string name="cd_mishkat_logo">شعار تطبيق مِشْكاة</string>
     <string name="cd_offline_shield">درع العمل دون اتصال والمصادر المعتمدة</string>
 
-    <!-- محرك الاستماع ووضع التنقل ومدير التحميلات -->
+    
     <string name="audio_reciters_title">اختر القارئ المعتمد</string>
     <string name="audio_quick_surahs_title">تشغيل سريع للسور</string>
     <string name="audio_repeat_title">تكرار الآية للحفظ</string>
@@ -268,13 +268,13 @@
     <string name="audio_prev_cd">الآية السابقة</string>
     <string name="audio_close_cd">إغلاق المشغل</string>
 
-    <!-- وضع التنقل -->
+    
     <string name="commute_title">وضع التنقل الآمن</string>
     <string name="commute_swipe_hint">اسحب يمينًا أو يسارًا للتنقل بين الآيات دون تشتيت</string>
     <string name="commute_prev_surah">السورة السابقة</string>
     <string name="commute_next_surah">السورة التالية</string>
 
-    <!-- مدير التحميلات دون إنترنت -->
+    
     <string name="download_title">مدير التحميلات دون إنترنت</string>
     <string name="download_storage_label">المساحة المستخدمة حاليًا</string>
     <string name="download_clear_all">حذف جميع التحميلات</string>
@@ -289,7 +289,7 @@
     <string name="download_deleted_notice">تم حذف ملفات السورة المحلية</string>
     <string name="download_cache_cleared">تم تنظيف جميع الملفات الصوتية المحلية</string>
 
-    <!-- الإعدادات الكاملة (6 مجموعات) والنسخ الاحتياطي -->
+    
     <string name="settings_section_display">1. المظهر والقراءة</string>
     <string name="settings_section_audio">2. الصوتيات والتحميل بدون إنترنت</string>
     <string name="settings_section_khatmah">3. الختمة والتذكيرات الهادئة</string>

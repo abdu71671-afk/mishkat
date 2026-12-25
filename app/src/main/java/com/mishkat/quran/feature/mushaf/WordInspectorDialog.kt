@@ -47,7 +47,7 @@ fun WordInspectorDialog(
     val context = LocalContext.current
     val words = remember(ayahTextUthmani) {
         ayahTextUthmani
-            .split(Regex("\s+"))
+            .split(Regex("\\s+"))
             .map { it.trim() }
             .filter { it.isNotEmpty() }
     }
